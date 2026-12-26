@@ -85,3 +85,4 @@ Chaque compétence acquise doit être démontrée par une preuve concrète.
 - Assistant IA : version V0 à développer.
 - Statut : en cours de construction.# competence
 # competence
+# competence
