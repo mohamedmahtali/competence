@@ -83,4 +83,4 @@ Chaque compétence acquise doit être démontrée par une preuve concrète.
 - Phase : initialisation du projet.
 - Certification en préparation : LFCS.
 - Assistant IA : version V0 à développer.
-- Statut : en cours de construction.
+- Statut : en cours de construction.# competence
