@@ -1,0 +1,54 @@
+# Secrets et identifiants
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.example.tfvars
+*.tfplan
+
+# Kubernetes
+.kube/
+kubeconfig
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environnements de laboratoire
+*.iso
+*.qcow2
+*.vdi
+*.vmdk
+.vagrant/
+
+# Données et modèles IA locaux
+models/
+datasets/private/
+
+# Fichiers temporaires
+*.log
+*.tmp
+.cache/
+
+# Données locales des outils
+.notebook/
+.vscode/
