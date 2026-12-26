@@ -167,6 +167,12 @@ Distinguer ce qui est réalisé, prévu et non vérifié.
 
 Mettre à jour le tableau de progression uniquement sur la base de résultats démontrés.
 
+### Synchronisation avec ChatGPT sur téléphone
+
+À la fin de chaque séance, mettre à jour [SYNC.md](SYNC.md) à la racine du dépôt à partir du compte rendu et des preuves disponibles. Actualiser la date et les rubriques concernées, notamment la prochaine action et les révisions J+2, J+7 et J+30.
+
+Distinguer les résultats observés, les actions prévues et les éléments à vérifier. Pour chaque compétence validée, indiquer son identifiant, son niveau et une référence vers la preuve d'autonomie. Utiliser des liens relatifs et des preuves expurgées de secrets et de données sensibles.
+
 ## 12. Passage des certifications
 
 Avant de recommander le passage d'un examen :
