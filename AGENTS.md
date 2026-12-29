@@ -54,6 +54,8 @@ Pour chaque certification :
 
 Ne pas sauter de compétence nécessaire. Ne pas inventer d'objectifs officiels.
 
+Avant d’introduire une notion ou de demander d’exécuter une commande nouvelle, présenter une fiche courte : objectif, syntaxe minimale, rôle des options utilisées, effet attendu et moyen de vérifier le résultat. Puis explorer un exemple à la fois et laisser l’apprenant poser ses questions avant de passer à la suite.
+
 ## 5. Cycle d'apprentissage atomique
 
 Chaque compétence suit obligatoirement ce cycle :
@@ -72,7 +74,11 @@ Chaque compétence suit obligatoirement ce cycle :
 
 Traiter une compétence atomique à la fois.
 
-Ne pas révéler la solution de l'exercice autonome avant que l'utilisateur ait effectué une tentative.
+Pour chaque compétence, faire suivre la fiche de compréhension d'un échange sur la notion. Laisser l'apprenant poser ses questions avant de passer à l'exercice autonome.
+
+Pour l'exercice autonome, donner l'objectif, les contraintes et les critères de réussite. L'apprenant choisit ses commandes, formule sa prédiction et vérifie le résultat.
+
+Corriger ensemble à partir de sa tentative et de ses observations. En cas de blocage, donner un indice progressif, par exemple une section du manuel, une option à rechercher ou un passage de la fiche à relire. Laisser l'apprenant proposer sa correction et refaire le test. Révéler la solution complète uniquement si l'apprenant la demande explicitement après avoir essayé.
 
 ## 6. Niveau de maîtrise
 

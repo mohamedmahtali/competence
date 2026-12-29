@@ -56,7 +56,7 @@ https://training.linuxfoundation.org/certification/linux-foundation-certified-sy
 
 ## Compétence active
 
-LFCS-00.01 — Architecture Linux.
+LFCS-00.02 — Espace utilisateur et espace noyau.
 
 ## Statut
 
